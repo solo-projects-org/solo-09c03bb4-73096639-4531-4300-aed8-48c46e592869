@@ -1,0 +1,16 @@
+services:
+  api:
+    build: .
+    image: cement-lab-compare:1.0
+    container_name: cement-lab-compare
+    environment:
+      DATABASE_PATH: /app/data/lab_compare.db
+    ports:
+      - "8000:8000"
+    volumes:
+      # SQLite 文件持久化：重建容器后报告与比对数据仍在
+      - lab-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  lab-data:

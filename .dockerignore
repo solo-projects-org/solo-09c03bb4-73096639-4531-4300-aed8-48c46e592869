@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/
+examples/
+data/
+*.db
+*.db-wal
+*.db-shm
+.git/
+README.md
+docker-compose.yml
